@@ -5,8 +5,8 @@
 // @description  try to take over the world!
 // @author       Andrew
 // @match        https://mealmagic.net
-// @updateURL    https://github.com/andrew6586/userscripts/blob/main/TestScript.user.js
-// @downloadURL  https://github.com/andrew6586/userscripts/blob/main/TestScript.user.js
+// @updateURL    https://github.com/andrew6586/userscripts/raw/refs/heads/main/TestScript.user.js
+// @downloadURL  https://github.com/andrew6586/userscripts/raw/refs/heads/main/TestScript.user.js
 // @grant        none
 // ==/UserScript==
 
